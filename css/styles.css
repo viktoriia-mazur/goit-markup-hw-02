@@ -64,7 +64,7 @@ body {
     text-decoration: underline;
 }
 
-.header-adress {
+.header-address {
     font-style: normal;
     text-decoration: none;
     font-weight: 400;
@@ -74,12 +74,12 @@ body {
     color: #434455;
 }
 
-.adress-link {
+.address-link {
     text-decoration: none;
     color: #434455;
 }
 
-.adress-link:hover, .adress-link:focus {
+.address-link:hover, .address-link:focus {
     text-decoration: underline;
     color: #404bbf;
 }
